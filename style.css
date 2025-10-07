@@ -1,0 +1,151 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #fef9ff, #f3f8ff);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(90deg, #5f9df7, #6e72fc);
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+    letter-spacing: 1px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2em;
+    font-weight: 600;
+}
+
+main {
+    padding: 40px;
+    max-width: 950px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.About {
+    margin-bottom: 30px;
+}
+
+.About-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.About-content img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #aac4ff;
+    object-fit: cover;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.About-content p {
+    font-size: 1.05em;
+    line-height: 1.7;
+}
+
+h2, h3 {
+    color: #2d2d2d;
+    margin-bottom: 10px;
+}
+
+.skills, .achievements, .academic {
+    margin: 30px auto;
+    max-width: 950px;
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.skills ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.skills li {
+    background-color: #dceeff;
+    display: inline-block;
+    margin: 6px;
+    padding: 8px 14px;
+    border-radius: 20px;
+    color: #185adb;
+    font-weight: 500;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: 0.98em;
+}
+
+th {
+    background-color: #5f9df7;
+    color: white;
+    padding: 12px;
+    font-weight: 600;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f6ff;
+}
+
+tr:hover {
+    background-color: #e0edff;
+    transition: 0.3s ease;
+}
+
+footer {
+    text-align: center;
+    padding: 18px;
+    background: linear-gradient(90deg, #6e72fc, #a98aff);
+    color: white;
+    font-size: 0.9em;
+    letter-spacing: 0.5px;
+    margin-top: 40px;
+}
+
+mark {
+    background-color: #5f9df7;
+    color: white;
+    border-radius: 4px;
+    padding: 2px 5px;
+}
+
+@media (max-width: 768px) {
+    main, .skills, .achievements, .academic {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .About-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .About-content img {
+        margin-bottom: 15px;
+    }
+}
